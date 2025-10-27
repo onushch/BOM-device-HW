@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Перевірка девайсів</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Перевірка девайсів</h1>
+    
+    <section id="camera-test">
+      <h2>Камера</h2>
+      <video id="camera" autoplay></video>
+      <p id="camera-status">Очікування...</p>
+    </section>
+
+    <section id="microphone-test">
+  <h2>Мікрофон</h2>
+  <div class="mic-controls">
+  </div>
+  <p id="mic-status">Очікування...</p>
+  <div id="recordings"></div>
+</section>
+
+
+    <section id="keyboard-test">
+      <h2>Клавіатура</h2>
+      <p>Натисніть клавіші: <span id="keys-pressed"></span></p>
+    </section>
+
+    <section id="mouse-test">
+      <h2>Мишка</h2>
+      <p>Ліва/права кнопка: <span id="mouse-buttons">Нічого</span></p>
+      <p>Скрол: <span id="mouse-wheel">0</span></p>
+      <p>Координати: <span id="mouse-pos">0,0</span></p>
+    </section>
+
+    <section id="internet-test">
+      <h2>Інтернет</h2>
+      <p id="internet-status">Перевірка...</p>
+    </section>
+
+    <section id="geolocation-test">
+      <h2>Геолокація</h2>
+      <p id="geo-status">Очікування...</p>
+    </section>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
